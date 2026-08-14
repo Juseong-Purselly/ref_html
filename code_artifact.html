@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>팔로워 시크릿 이벤트 | AERO ACTIVE</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+            background-color: #09090b; /* zinc-950 */
+            color: #f4f4f5; /* zinc-100 */
+        }
+        /* 가로 스크롤바 숨기기 */
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+        .gradient-text {
+            background: linear-gradient(to right, #38bdf8, #818cf8);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+    </style>
+</head>
+<body class="antialiased selection:bg-indigo-500 selection:text-white">
+
+    <!-- 모바일 컨테이너 (PC에서도 모바일 비율로 보이게 중앙 정렬) -->
+    <div class="max-w-md mx-auto bg-zinc-950 min-h-screen relative shadow-2xl overflow-hidden pb-20">
+
+        <!-- Header -->
+        <header class="sticky top-0 z-50 bg-zinc-950/80 backdrop-blur-md border-b border-zinc-800">
+            <div class="flex justify-between items-center px-4 h-14">
+                <button class="text-zinc-300 hover:text-white">
+                    <i class="fa-solid fa-chevron-left text-lg"></i>
+                </button>
+                <h1 class="text-lg font-bold tracking-wider">AERO ACTIVE</h1>
+                <div class="flex gap-4">
+                    <button class="text-zinc-300 hover:text-white"><i class="fa-solid fa-magnifying-glass"></i></button>
+                    <button class="text-zinc-300 hover:text-white relative">
+                        <i class="fa-solid fa-cart-shopping"></i>
+                        <span class="absolute -top-1 -right-1 bg-indigo-500 text-[10px] w-3.5 h-3.5 rounded-full flex items-center justify-center font-bold">2</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <!-- 1. 기획전 소개 (Hero Section) -->
+        <section class="relative pt-12 pb-16 px-5 text-center">
+            <div class="absolute inset-0 bg-gradient-to-b from-indigo-900/20 to-transparent pointer-events-none"></div>
+            <div class="relative z-10">
+                <span class="inline-block py-1 px-3 rounded-full bg-indigo-500/20 text-indigo-400 text-xs font-bold mb-4 tracking-widest border border-indigo-500/30">
+                    ONLY FOR FOLLOWERS
+                </span>
+                <h2 class="text-4xl font-black mb-3 leading-tight tracking-tight">
+                    팔로워<br>
+                    <span class="gradient-text">시크릿 이벤트</span>
+                </h2>
+                <p class="text-zinc-400 text-sm font-medium leading-relaxed mt-4">
+                    항상 함께해주시는 팔로워분들을 위한<br>
+                    가장 강력한 퍼포먼스 기어 할인 혜택
+                </p>
+                <div class="mt-6 flex justify-center gap-2 text-xl">
+                    <i class="fa-solid fa-lock-open text-indigo-400"></i>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. 혜택 소개 (Benefits) -->
+        <section class="px-4 pb-12">
+            <h3 class="text-lg font-bold mb-4 flex items-center gap-2">
+                <i class="fa-solid fa-ticket text-indigo-400"></i> 시크릿 혜택
+            </h3>
+            
+            <div class="flex flex-col gap-3">
+                <!-- 혜택 1 -->
+                <div class="bg-gradient-to-r from-indigo-950 to-zinc-900 border border-indigo-500/30 rounded-xl p-5 flex items-center justify-between relative overflow-hidden">
+                    <div class="absolute -right-4 -top-4 w-16 h-16 bg-indigo-500/10 rounded-full blur-xl"></div>
+                    <div>
+                        <p class="text-zinc-300 text-xs font-bold mb-1">기본 혜택</p>
+                        <h4 class="text-white text-xl font-black">전품목 <span class="text-indigo-400">30%</span> 할인</h4>
+                    </div>
+                    <div class="w-10 h-10 rounded-full bg-indigo-500/20 flex items-center justify-center text-indigo-400">
+                        <i class="fa-solid fa-arrow-down"></i>
+                    </div>
+                </div>
+
+                <!-- 혜택 2 -->
+                <div class="bg-zinc-900 border border-zinc-800 rounded-xl p-5 flex items-center justify-between">
+                    <div>
+                        <p class="text-zinc-400 text-xs font-bold mb-1">15만원 이상 구매 시</p>
+                        <h4 class="text-white text-lg font-bold">추가 <span class="text-cyan-400">10%</span> 할인</h4>
+                    </div>
+                    <span class="text-xs font-bold bg-zinc-800 px-2 py-1 rounded text-zinc-300">자동적용</span>
+                </div>
+
+                <!-- 혜택 3 -->
+                <div class="bg-zinc-900 border border-zinc-800 rounded-xl p-5 flex items-center justify-between">
+                    <div>
+                        <p class="text-zinc-400 text-xs font-bold mb-1">20만원 이상 구매 시</p>
+                        <h4 class="text-white text-lg font-bold">추가 <span class="text-cyan-400">15%</span> 할인</h4>
+                    </div>
+                    <span class="text-xs font-bold bg-zinc-800 px-2 py-1 rounded text-zinc-300">자동적용</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. 주요 세트 소개 (Set Combinations) -->
+        <section class="pb-12 bg-zinc-900/50 pt-8 border-t border-b border-zinc-800/50">
+            <div class="px-4 mb-4 flex justify-between items-end">
+                <div>
+                    <h3 class="text-lg font-bold mb-1">BEST 콤보 세트</h3>
+                    <p class="text-xs text-zinc-400">조합 구매 시 최대 36% 할인</p>
+                </div>
+                <div class="flex gap-1">
+                    <div class="w-2 h-2 rounded-full bg-indigo-500"></div>
+                    <div class="w-2 h-2 rounded-full bg-zinc-700"></div>
+                    <div class="w-2 h-2 rounded-full bg-zinc-700"></div>
+                </div>
+            </div>
+
+            <!-- 가로 스크롤 영역 -->
+            <div class="flex overflow-x-auto hide-scrollbar snap-x snap-mandatory px-4 gap-4 pb-4">
+                
+                <!-- 세트 1 -->
+                <div class="min-w-[260px] w-[260px] bg-zinc-950 rounded-xl border border-zinc-800 snap-center overflow-hidden flex-shrink-0 relative">
+                    <div class="absolute top-2 right-2 bg-rose-500 text-white text-[10px] font-bold px-2 py-1 rounded z-10 shadow-lg">최대 28% OFF</div>
+                    <div class="flex h-32 w-full">
+                        <div class="w-1/2 bg-zinc-800 relative">
+                            <img src="https://placehold.co/200x200/222/ddd?text=Aero+Tee" alt="반팔티" class="w-full h-full object-cover opacity-80">
+                        </div>
+                        <div class="w-1/2 bg-zinc-700 relative border-l border-zinc-900">
+                            <img src="https://placehold.co/200x200/111/ddd?text=5inch+Shorts" alt="쇼츠" class="w-full h-full object-cover opacity-80">
+                            <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                                <div class="w-6 h-6 bg-zinc-950 rounded-full flex items-center justify-center text-xs font-bold border border-zinc-700 shadow-md transform -translate-x-3">+</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="text-sm font-bold text-white mb-2 leading-tight">에어로 매쉬 반팔티<br><span class="text-zinc-400 text-xs font-normal">+ 에어로 5인치 쇼츠</span></h4>
+                        <div class="flex items-center gap-2">
+                            <span class="text-rose-400 font-bold">78,000원</span>
+                            <span class="text-zinc-500 text-xs line-through">109,000원</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 세트 2 -->
+                <div class="min-w-[260px] w-[260px] bg-zinc-950 rounded-xl border border-zinc-800 snap-center overflow-hidden flex-shrink-0 relative">
+                    <div class="absolute top-2 right-2 bg-rose-500 text-white text-[10px] font-bold px-2 py-1 rounded z-10 shadow-lg">최대 28% OFF</div>
+                    <div class="flex h-32 w-full">
+                        <div class="w-1/2 bg-zinc-800 relative">
+                            <img src="https://placehold.co/200x200/222/ddd?text=Aero+Tee" alt="반팔티" class="w-full h-full object-cover opacity-80">
+                        </div>
+                        <div class="w-1/2 bg-zinc-700 relative border-l border-zinc-900">
+                            <img src="https://placehold.co/200x200/111/ddd?text=Windbreaker" alt="윈드브레이커" class="w-full h-full object-cover opacity-80">
+                            <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                                <div class="w-6 h-6 bg-zinc-950 rounded-full flex items-center justify-center text-xs font-bold border border-zinc-700 shadow-md transform -translate-x-3">+</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="text-sm font-bold text-white mb-2 leading-tight">에어로 매쉬 반팔티<br><span class="text-zinc-400 text-xs font-normal">+ 에어로 헥스 윈드브레이커</span></h4>
+                        <div class="flex items-center gap-2">
+                            <span class="text-rose-400 font-bold">129,000원</span>
+                            <span class="text-zinc-500 text-xs line-through">179,000원</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 세트 3 -->
+                <div class="min-w-[260px] w-[260px] bg-zinc-950 rounded-xl border border-zinc-800 snap-center overflow-hidden flex-shrink-0 relative">
+                    <div class="absolute top-2 right-2 bg-indigo-500 text-white text-[10px] font-bold px-2 py-1 rounded z-10 shadow-lg">최대 36% OFF</div>
+                    <div class="flex h-32 w-full">
+                        <div class="w-1/2 bg-zinc-800 relative">
+                            <img src="https://placehold.co/200x200/222/ddd?text=5inch+Shorts" alt="쇼츠" class="w-full h-full object-cover opacity-80">
+                        </div>
+                        <div class="w-1/2 bg-zinc-700 relative border-l border-zinc-900">
+                            <img src="https://placehold.co/200x200/111/ddd?text=Compression" alt="타이즈" class="w-full h-full object-cover opacity-80">
+                            <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                                <div class="w-6 h-6 bg-zinc-950 rounded-full flex items-center justify-center text-xs font-bold border border-zinc-700 shadow-md transform -translate-x-3">+</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="text-sm font-bold text-white mb-2 leading-tight">에어로 5인치 쇼츠<br><span class="text-zinc-400 text-xs font-normal">+ 에어로 메쉬 컴프레션 타이즈</span></h4>
+                        <div class="flex items-center gap-2">
+                            <span class="text-indigo-400 font-bold">89,000원</span>
+                            <span class="text-zinc-500 text-xs line-through">139,000원</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 세트 4 -->
+                <div class="min-w-[260px] w-[260px] bg-zinc-950 rounded-xl border border-zinc-800 snap-center overflow-hidden flex-shrink-0 relative">
+                    <div class="absolute top-2 right-2 bg-indigo-500 text-white text-[10px] font-bold px-2 py-1 rounded z-10 shadow-lg">최대 36% OFF</div>
+                    <div class="flex h-32 w-full">
+                        <div class="w-1/2 bg-zinc-800 relative">
+                            <img src="https://placehold.co/200x200/222/ddd?text=Windbreaker" alt="윈드브레이커" class="w-full h-full object-cover opacity-80">
+                        </div>
+                        <div class="w-1/2 bg-zinc-700 relative border-l border-zinc-900">
+                            <img src="https://placehold.co/200x200/111/ddd?text=Compression" alt="타이즈" class="w-full h-full object-cover opacity-80">
+                            <div class="absolute inset-0 flex items-center justify-center pointer-events-none">
+                                <div class="w-6 h-6 bg-zinc-950 rounded-full flex items-center justify-center text-xs font-bold border border-zinc-700 shadow-md transform -translate-x-3">+</div>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="p-4">
+                        <h4 class="text-sm font-bold text-white mb-2 leading-tight">에어로 헥스 윈드브레이커<br><span class="text-zinc-400 text-xs font-normal">+ 에어로 메쉬 컴프레션 타이즈</span></h4>
+                        <div class="flex items-center gap-2">
+                            <span class="text-indigo-400 font-bold">135,000원</span>
+                            <span class="text-zinc-500 text-xs line-through">211,000원</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 4. 제품 리스트 (Product List) -->
+        <section class="px-4 py-12">
+            <div class="flex justify-between items-center mb-6">
+                <h3 class="text-lg font-bold">전체 상품 <span class="text-indigo-400">30%</span></h3>
+                <button class="text-xs text-zinc-400 flex items-center gap-1 bg-zinc-900 px-2 py-1 rounded">
+                    인기순 <i class="fa-solid fa-chevron-down text-[10px]"></i>
+                </button>
+            </div>
+
+            <!-- Grid Layout (2 columns) -->
+            <div class="grid grid-cols-2 gap-x-3 gap-y-6" id="productList">
+                <!-- Javascript를 통해 아래 목록의 아이템들이 생성됩니다 -->
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer class="bg-zinc-900 px-4 py-8 mt-8 border-t border-zinc-800 text-center pb-24">
+            <h2 class="text-sm font-bold mb-2 text-zinc-300">AERO ACTIVE</h2>
+            <p class="text-xs text-zinc-500 mb-4">본 이벤트는 팔로워 한정으로 진행되며,<br>준비된 재고 소진 시 조기 종료될 수 있습니다.</p>
+            <div class="text-[10px] text-zinc-600 space-x-2">
+                <span>이용약관</span>
+                <span>|</span>
+                <span>개인정보처리방침</span>
+                <span>|</span>
+                <span>고객센터</span>
+            </div>
+        </footer>
+
+        <!-- Bottom Navigation Bar (Mobile App Style) -->
+        <div class="fixed bottom-0 w-full max-w-md bg-zinc-950/90 backdrop-blur-lg border-t border-zinc-800 flex justify-around py-3 z-50">
+            <button class="flex flex-col items-center text-zinc-500 hover:text-white transition">
+                <i class="fa-solid fa-house text-lg mb-1"></i>
+                <span class="text-[9px]">홈</span>
+            </button>
+            <button class="flex flex-col items-center text-zinc-500 hover:text-white transition">
+                <i class="fa-solid fa-list text-lg mb-1"></i>
+                <span class="text-[9px]">카테고리</span>
+            </button>
+            <button class="flex flex-col items-center text-indigo-400 transition">
+                <i class="fa-solid fa-gift text-lg mb-1"></i>
+                <span class="text-[9px] font-bold">시크릿</span>
+            </button>
+            <button class="flex flex-col items-center text-zinc-500 hover:text-white transition">
+                <i class="fa-regular fa-user text-lg mb-1"></i>
+                <span class="text-[9px]">마이페이지</span>
+            </button>
+        </div>
+
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            // 제품 목록 데이터 (요청하신 리스트 정리)
+            const products = [
+                { name: "컴프레션 쇼츠", price: 59000, img: "Shorts" },
+                { name: "컴프레션 롱쇼츠", price: 69000, img: "Long+Shorts" },
+                { name: "5인치 쇼츠", price: 55000, img: "5inch" },
+                { name: "7인치 매쉬 쇼츠", price: 59000, img: "7inch+Mesh" },
+                { name: "5인치 조거", price: 79000, img: "Jogger" },
+                { name: "슬리브 롱", price: 65000, img: "Long+Sleeve" },
+                { name: "매쉬 슬리브 롱", price: 69000, img: "Mesh+Sleeve" },
+                { name: "탱크 탑", price: 45000, img: "Tank" },
+                { name: "매쉬 탱크", price: 49000, img: "Mesh+Tank" },
+                { name: "에어로 티", price: 55000, img: "Aero+Tee" },
+                { name: "에어로 메쉬 티", price: 59000, img: "Aero+Mesh" },
+                { name: "윈드브레이커 자켓", price: 129000, img: "Windbreaker" },
+                { name: "하프 집업", price: 89000, img: "Half+Zip" },
+                { name: "언라인드 쇼츠 7인치", price: 55000, img: "Unlined+7" },
+                { name: "언라인드 쇼츠 5인치", price: 55000, img: "Unlined+5" },
+                { name: "탠클 티", price: 49000, img: "Tencel+Tee" }
+            ];
+
+            const productListContainer = document.getElementById('productList');
+
+            // 천단위 콤마 함수
+            const formatPrice = (num) => num.toString().replace(/\B(?=(\d{3})+(?!\d))/g, ",");
+
+            // 상품 카드 생성 및 렌더링
+            products.forEach((product, index) => {
+                const discountRate = 0.30; // 30% 할인
+                const discountedPrice = Math.floor(product.price * (1 - discountRate));
+                
+                // 임의의 배경색 배열 (디자인적 요소를 위해)
+                const bgColors = ['111', '1a1a1a', '222', '0f172a'];
+                const bgColor = bgColors[index % bgColors.length];
+
+                const cardHTML = `
+                    <div class="flex flex-col group cursor-pointer">
+                        <div class="relative w-full aspect-[4/5] bg-zinc-800 rounded-lg overflow-hidden mb-3">
+                            <!-- 상품 이미지 placeholder -->
+                            <img src="https://placehold.co/400x500/${bgColor}/a1a1aa?text=${product.img}" alt="${product.name}" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300">
+                            
+                            <!-- 30% 할인 뱃지 -->
+                            <div class="absolute top-2 left-2 bg-indigo-500 text-white text-[10px] font-bold px-2 py-1 rounded">
+                                30%
+                            </div>
+                            <!-- 장바구니 아이콘 -->
+                            <button class="absolute bottom-2 right-2 w-8 h-8 bg-zinc-900/80 rounded-full flex items-center justify-center text-white backdrop-blur-sm border border-zinc-700 hover:bg-indigo-500 hover:border-indigo-500 transition">
+                                <i class="fa-solid fa-cart-plus text-xs"></i>
+                            </button>
+                        </div>
+                        
+                        <div class="px-1">
+                            <h4 class="text-sm font-medium text-zinc-200 mb-1 truncate">${product.name}</h4>
+                            <div class="flex flex-col">
+                                <span class="text-zinc-500 text-xs line-through">${formatPrice(product.price)}원</span>
+                                <div class="flex items-center gap-1.5">
+                                    <span class="text-indigo-400 font-bold text-sm">30%</span>
+                                    <span class="text-white font-bold text-base">${formatPrice(discountedPrice)}원</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                `;
+                productListContainer.insertAdjacentHTML('beforeend', cardHTML);
+            });
+        });
+    </script>
+</body>
+</html>
